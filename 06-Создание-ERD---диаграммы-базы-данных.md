@@ -30,6 +30,6 @@ Cвойства базы данных => Файлы => Владелец: sa
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image19.png]]
 
-6. Создание диаграммы ERD (для сохранение ПКM => Копировать в буфер)
+6. Создание диаграммы ERD (для сохранения нажмите ПКM => Копировать в буфер)
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image20.png]]
