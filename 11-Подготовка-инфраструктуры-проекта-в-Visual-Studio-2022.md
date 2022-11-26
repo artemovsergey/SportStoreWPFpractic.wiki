@@ -95,7 +95,7 @@ optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLo
 Успешное подключение к базе данных
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image76.png]]
 
-
+**Коммит**: подключение к базе данных
 
 
 
