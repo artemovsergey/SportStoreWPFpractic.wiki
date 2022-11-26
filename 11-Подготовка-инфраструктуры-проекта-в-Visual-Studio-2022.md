@@ -2,7 +2,7 @@
 
 Рассмотрим текущее положение архитектуры приложения в обозревателе решений
 
-![](image59.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image59.png]]
 
 
 ## Установка ```Nuget-package```
@@ -16,17 +16,17 @@
 
 Управление пакетами ```Nuget``` в Visual Studio
 
-![](image60.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image60.png]]
 
 Установка ```Entity Framework Core```
 
-![](image61.png)
-![](image62.png)
-![](image63.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image61.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image62.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image63.png]]
 
 В зависимостях проекта можно посмотреть установленные пакеты:
 
-![](image64.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image64.png]]
 
 Установите самостоятельно остальные 3 пакета
 
@@ -34,26 +34,26 @@
 
 ## Настройка папки для хранения ресурсов приложения
 Создайте в проекте папку ```Resources```, которую поместите файл логотипа и иконки для приложения
-![](image65.png)
-![](image66.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image65.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image66.png]]
 
 В свойствах каждого файла в пункте 
 
 ```Действия при сборке``` отметить ```Ресурс```
 ```Копировать в выходной каталоге``` отметить ```Копировать более новую версию```
 
-![](image67.png)
-![](image68.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image67.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image68.png]]
 
 ## ```App.config```
 
 Создайте новый элемент
-![](image69.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image69.png]]
 
-![](image70.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image70.png]]
 
 ## Определение строки подключения в конфиге
-![](image71.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image71.png]]
 
 
 
@@ -70,10 +70,10 @@
 
 Команда создает модели из каждой сущности в базе данных, учитывая связи, а также создает класс контекста для работы с данными как с классами.
 
-![](image72.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image72.png]]
 
 Успешное восстановление. Обратите внимание, до выполнения команды не должно быть ошибок при сборке проекта
-![](image73.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image73.png]]
 
 В папке ``Models``` в файле ```SportStoreContex.cs``` в методе ```OnConfiguring``` замените строку подключения на
 
@@ -84,16 +84,16 @@ optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLo
 
 В итоге архитектура проекта
 
-![](image74.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image74.png]]
 
 ## Проверка подключения к базе данных
 
 В файле ```MainWindow.cs``` в конструкторе класса ```MainWindow``` вызовем объект класса ```SportStoreContext```, для чего надо будет подключить пространство имен из папки ```Models```:  ```using SportStore.Models```. Потом найдем первого пользователя в таблице ```User```.
 
-![](image75.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image75.png]]
 
 Успешное подключение к базе данных
-![](image76.png)
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image76.png]]
 
 
 
