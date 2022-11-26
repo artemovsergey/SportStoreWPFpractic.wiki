@@ -115,7 +115,7 @@ optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLo
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image79.png]]
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image80.png]]
 
-Внешний вид обозреватель решений при подключении системы контроля версий ```git```
+Внешний вид обозревателя решений при подключении системы контроля версий ```git```
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image81.png]]
 
