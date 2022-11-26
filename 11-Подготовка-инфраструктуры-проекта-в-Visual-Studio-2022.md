@@ -83,7 +83,7 @@
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image73.png]]
 
-В папке ``Models``` в файле ```SportStoreContex.cs``` в методе ```OnConfiguring``` замените строку подключения на
+В папке ```Models``` в файле ```SportStoreContex.cs``` в методе ```OnConfiguring``` замените строку подключения на:
 
 ```Csharp
 optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLocalDb"].ToString());
