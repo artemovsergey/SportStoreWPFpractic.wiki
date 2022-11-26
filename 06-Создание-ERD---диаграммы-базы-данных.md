@@ -5,6 +5,7 @@
 1. Подключение
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image13.png]]
+
 2. Список объектов баз данных 
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image14.png]]
