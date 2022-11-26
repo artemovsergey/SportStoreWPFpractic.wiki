@@ -97,9 +97,17 @@ optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLo
 
 **Коммит**: подключение к базе данных
 
+## Работа c ```git``` из Visual Studio
 
+Сделать коммит из Visual Studio => Зафиксировать
 
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image77.png]]
 
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image78.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image79.png]][[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image80.png]]
 
+Внешний вид обозреватель решений при подключении системы контроля версий ```git```
+
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image81.png]]
 
 
