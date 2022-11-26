@@ -24,40 +24,47 @@
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image62.png]]
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image63.png]]
 
-В зависимостях проекта можно посмотреть установленные пакеты:
-
-[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image64.png]]
+В зависимостях проекта можно посмотреть установленные пакеты
 
 Установите самостоятельно остальные 3 пакета
 
 **Коммит**: установка ```Nuget-package```
 
 ## Настройка папки для хранения ресурсов приложения
-Создайте в проекте папку ```Resources```, которую поместите файл логотипа и иконки для приложения
+
+Создайте в проекте папку ```Resources```,в которую поместите файл логотипа и иконки для приложения (см. общие ресурсы)
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image65.png]]
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image66.png]]
 
 В свойствах каждого файла в пункте 
 
 ```Действия при сборке``` отметить ```Ресурс```
+
 ```Копировать в выходной каталоге``` отметить ```Копировать более новую версию```
 
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image67.png]]
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image68.png]]
 
 ## ```App.config```
 
 Создайте новый элемент
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image69.png]]
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image70.png]]
 
 ## Определение строки подключения в конфиге
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image71.png]]
 
 
 
 ## Папка ```Infrastructure``` для классов-помощников
+
 Создайте папку ```Infrastructure``` в проекте
 
 ## Восстановление классов сущностей из базы данных с помощью Scaffold
@@ -73,6 +80,7 @@
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image72.png]]
 
 Успешное восстановление. Обратите внимание, до выполнения команды не должно быть ошибок при сборке проекта
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image73.png]]
 
 В папке ``Models``` в файле ```SportStoreContex.cs``` в методе ```OnConfiguring``` замените строку подключения на
@@ -93,6 +101,7 @@ optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLo
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image75.png]]
 
 Успешное подключение к базе данных
+
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image76.png]]
 
 **Коммит**: подключение к базе данных
@@ -102,9 +111,9 @@ optionsBuilder.UseSqlServer(ConfigurationManager.ConnectionStrings["ConnectionLo
 Сделать коммит из Visual Studio => Зафиксировать
 
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image77.png]]
-
 [[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image78.png]]
-[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image79.png]][[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image80.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image79.png]]
+[[https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image80.png]]
 
 Внешний вид обозреватель решений при подключении системы контроля версий ```git```
 
