@@ -53,13 +53,13 @@
 ![](https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image33.png)
 
 
-Таблица ```Order``` в базе даннных
+Таблица ```Order``` в базе данных
 
 ![](https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image34.png)
 
 Очевидно, что в базу данных надо добавить дополнительные столбцы
 
-Открытие контруктора таблицы
+Открытие конструктора таблицы
 
 ![](https://github.com/artemovsergey/SportStoreWPFpractica/raw/master/images/image35.png)
 
